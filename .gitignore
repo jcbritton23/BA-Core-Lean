@@ -1,0 +1,17 @@
+# Lean 4 / Lake build artifacts
+.lake/
+build/
+
+# Third-party public research datasets (download from original sources listed in README.md)
+data/
+
+# Personal Substack writing drafts, verbatim riffs, and editorial notes
+substack_*.md
+
+# Earlier superseded draft figure
+post-figures/ba-forecast-comparison.png
+
+# Python & OS clutter
+__pycache__/
+*.pyc
+.DS_Store
