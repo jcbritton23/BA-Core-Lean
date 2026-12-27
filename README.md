@@ -1,10 +1,12 @@
-# BA-Core-Lean
+# Behavioral activation, rest and avoidance
 
-A minimal, purely behavioral, theorem-verified formalization of **Behavioral Activation (BA)** in [Lean 4](https://lean-lang.org/), paired with empirical pattern checks and out-of-sample forecasting benchmarks across five open longitudinal datasets.
+Taking a break can help someone recover. Pulling back can also become a pattern of avoidance. How would we tell the difference?
 
-*Companion Substack essay: [Link coming soon]*
+I used behavioral activation, a therapy approach that looks at how daily activities and mood affect each other, to spell out when my model predicts each pattern. I chose the clinical questions and the cases where the distinction gets tricky. With AI assistance, I translated those ideas into [Lean](https://lean-lang.org/), which checks whether the conclusions follow from the rules.
 
-> **Note:** This is an educational and research formalization exploring how clinical psychology conceptualizations can be expressed and pressure-tested as machine-checked proofs. It is not a clinical tool or medical advice.
+I then used five public datasets to check for those patterns and compared the model’s forecasts with simpler predictions, like assuming someone will feel the same as they did at the last check-in.
+
+The proofs tell us what follows from the assumptions. Whether those assumptions fit people’s lives is a separate question. This is a research model.
 
 ![How the behavioral activation model works](post-figures/ba-model-overview.png)
 
